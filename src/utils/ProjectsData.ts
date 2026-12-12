@@ -69,7 +69,7 @@ export const projectsData = [
     status: 'E-commerce dashboard for managing fresh products with complete features for inventory, sales, and reporting.',
     tech: 'React, Next.JS, TypeScript, Tailwind CSS',
     github: 'https://github.com/Tomi-012',
-    demo: 'https://sumber-segar.com'
+    demo: 'https://sumbersegar.masrori.my.id'
   },
   {
     id: 9,
