@@ -159,7 +159,7 @@ export const projectsData = [
     status: 'Chrome Manifest V3 extension for real-time manga & comic translation powered by 12+ BYOK Cloud Vision AI providers and a precision bubble overlay engine.',
     tech: 'JavaScript, Chrome Extension MV3, HTML, CSS, Vision AI',
     github: 'https://github.com/Tomi-012/Extensions-Translate-Teks-Manga-Komic',
-    demo: ''
+    demo: 'https://github.com/Tomi-012/Extensions-Translate-Teks-Manga-Komic'
   },
   {
     id: 19,
