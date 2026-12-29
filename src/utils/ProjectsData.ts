@@ -150,7 +150,7 @@ export const projectsData = [
     status: 'Prepaid ISP billing and operations platform integrating MikroTik PPPoE, Midtrans Snap, WhatsApp notifications, customer portal, and public catalog.',
     tech: 'PHP, Tailwind CSS, JavaScript, MySQL, MikroTik API, Midtrans',
     github: 'https://github.com/Tomi-012/Website-Prabayar-Fauzan-Net',
-    demo: 'https://prabayar.fzn.co.id'
+    demo: ''
   },
   {
     id: 18,
