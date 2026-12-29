@@ -190,7 +190,7 @@ export const projectsData = [
   },
   {
     id: 22,
-    name: 'Raiden · Percakapan 3D',
+    name: 'Raiden 3D AI Companion',
     imageUrl: '/img_projects/raiden-ai-3d.png',
     status: 'Local 3D AI companion with an interactive VRM avatar, Japanese GPT-SoVITS voice synthesis (Shogun & Makoto), Faster-Whisper mic input, lip-sync, and SQLite memory.',
     tech: 'Three.js, three-vrm, Python, FastAPI, GPT-SoVITS, Faster-Whisper, SQLite',
