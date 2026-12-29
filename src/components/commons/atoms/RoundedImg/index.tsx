@@ -1,4 +1,10 @@
-const RoundedImg = ({ src, index, text } : any) => {
+interface RoundedImgProps {
+  src?: string;
+  index: number;
+  text?: string;
+}
+
+const RoundedImg = ({ src, index, text }: RoundedImgProps) => {
   return (
     <div
       key={index}
@@ -9,7 +15,7 @@ const RoundedImg = ({ src, index, text } : any) => {
       ) : (
         <img
           src={src}
-          alt={index}
+          alt={String(index)}
           className="h-full w-full rounded-full object-fill"
         />
       )}

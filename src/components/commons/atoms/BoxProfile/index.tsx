@@ -1,6 +1,12 @@
 import { RiArrowDownSLine } from "react-icons/ri";
 
-const BoxProfile = ({ picture, name, onClick } : any) => {
+interface BoxProfileProps {
+  picture: string;
+  name: string;
+  onClick?: () => void;
+}
+
+const BoxProfile = ({ picture, name, onClick }: BoxProfileProps) => {
     return (
       <button
         className="flex h-10 cursor-pointer items-center justify-center gap-3 rounded-full border-2 border-(--bg-primary-cray) bg-transparent pr-3 pl-1 opacity-85 hover:opacity-100"

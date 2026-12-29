@@ -1,4 +1,4 @@
-import { useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router";
 import CardMedium from "../../atoms/CardMedium";
 import DoubleCurvedText from "../../atoms/DoubleCurvedtext";
 

@@ -1,8 +1,20 @@
 import { useTranslation } from "react-i18next";
 import RoundedImg from "../RoundedImg";
 
+interface TechItem {
+  icon: string;
+}
 
-const CardLarge = ({ img, tech, index, onClick }: any) => {
+interface CardLargeProps {
+  img: string;
+  tech: TechItem[];
+  index: number;
+  text?: string;
+  title?: string;
+  onClick?: () => void;
+}
+
+const CardLarge = ({ img, tech, index, onClick }: CardLargeProps) => {
   const { t } = useTranslation();
 
   const viewButton = (extraClass?: string) => (
@@ -29,7 +41,7 @@ const CardLarge = ({ img, tech, index, onClick }: any) => {
           </p>
         </div>
         <div className="relative z-1 flex">
-          {tech.map((item : any, idx : number) => (
+          {tech.map((item, idx) => (
             <RoundedImg key={idx} src={item.icon} index={idx} />
           ))}
         </div>

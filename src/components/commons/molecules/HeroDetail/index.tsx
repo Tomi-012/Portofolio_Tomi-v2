@@ -2,7 +2,7 @@ import BoxSocial from "../../atoms/BoxSocial";
 import CardLarge from "../../atoms/CardLarge";
 import CardSmall from "../../atoms/CardSmall";
 import RoundedImg from "../../atoms/RoundedImg";
-import { useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router";
 
 import {
   listIndustries,

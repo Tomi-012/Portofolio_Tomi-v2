@@ -1,6 +1,12 @@
 import { FaArrowRight } from "react-icons/fa";
 
-const CardSmall = ({ img, title, link } : any) => {
+interface CardSmallProps {
+  img: string;
+  title: string;
+  link: string;
+}
+
+const CardSmall = ({ img, title, link }: CardSmallProps) => {
   return (
     <button
       className="relative flex h-24 w-32 cursor-pointer flex-col items-center justify-center rounded-xl bg-(--bg-tertiary-cray) p-2 shadow-lg transition-transform duration-300 ease-in-out hover:scale-105"

@@ -1,4 +1,4 @@
-import { Outlet } from "react-router-dom";
+import { Outlet } from "react-router";
 import Navbar from "../../commons/molecules/Navbar";
 import "./mainLayout.css";
 

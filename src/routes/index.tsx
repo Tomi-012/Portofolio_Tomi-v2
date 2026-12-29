@@ -1,12 +1,24 @@
-import { Route, Routes } from "react-router-dom";
+import { Route, Routes } from "react-router";
 import routes from "./AppRoutes";
-import { Suspense } from "react";
+import { Suspense, type ComponentType } from "react";
 
-const renderRoute = (route : any) => {
+interface AppRoute {
+  name: string;
+  path: string;
+  key?: string;
+  index?: boolean;
+  requireAuth?: boolean;
+  isLazy?: boolean;
+  props?: Record<string, unknown>;
+  Component: ComponentType<Record<string, unknown>>;
+  routes?: AppRoute[];
+}
+
+const renderRoute = (route: AppRoute) => {
   const { requireAuth, isLazy, props } = route;
 
-  const renderRoutes = (routes : any) => {
-    return routes ? routes.map(renderRoute) : null;
+  const renderRoutes = (childRoutes: AppRoute[]) => {
+    return childRoutes ? childRoutes.map(renderRoute) : null;
   };
 
   const Component = route.Component;
@@ -25,13 +37,12 @@ const renderRoute = (route : any) => {
     routeElement
   );
 
+  if (route.index) {
+    return <Route index key={route.name} element={routeComponent} />;
+  }
+
   return (
-    <Route
-      path={route.index ? undefined : route.path}
-      index={route.index}
-      key={route.name}
-      element={routeComponent}
-    >
+    <Route path={route.path} key={route.name} element={routeComponent}>
       {route.routes && renderRoutes(route.routes)}
     </Route>
   );

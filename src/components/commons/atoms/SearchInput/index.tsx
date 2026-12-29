@@ -1,7 +1,14 @@
+import type { KeyboardEvent } from "react";
 import { IoSearch } from "react-icons/io5";
 
-const SearchInput = ({ value, onChange, onSearch } : any) => {
-    const handleKeyDown = (e : any) => {
+interface SearchInputProps {
+  value: string;
+  onChange: (value: string) => void;
+  onSearch: (value: string) => void;
+}
+
+const SearchInput = ({ value, onChange, onSearch }: SearchInputProps) => {
+    const handleKeyDown = (e: KeyboardEvent<HTMLInputElement>) => {
       if (e.key === "Enter") {
         onSearch(value);
       }

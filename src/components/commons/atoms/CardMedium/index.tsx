@@ -1,6 +1,12 @@
 import { FaArrowRight } from "react-icons/fa";
 
-const CardMedium = ({ bgImg, title, onClick } : any) => {
+interface CardMediumProps {
+  bgImg: string;
+  title: string;
+  onClick?: () => void;
+}
+
+const CardMedium = ({ bgImg, title, onClick }: CardMediumProps) => {
   return (
     <button
       className={`shadow-3xl relative flex h-34 w-34 cursor-pointer flex-col justify-end rounded-2xl bg-cover bg-center text-white shadow-lg max-md:h-28 max-md:w-28 overflow-hidden hover:scale-95 transition-transform duration-300 ease-in-out group`}

@@ -1,6 +1,19 @@
 import RoundedImg from "../RoundedImg";
 
-const Modal = ({ isOpen, onClose, data } : any) => {
+interface ModalData {
+  background: string;
+  title: string;
+  desc: string;
+  list_tech: { icon: string }[];
+}
+
+interface ModalProps {
+  isOpen: boolean;
+  onClose: () => void;
+  data: ModalData;
+}
+
+const Modal = ({ isOpen, onClose, data }: ModalProps) => {
   if (!isOpen) return null;
 
   return (
@@ -33,7 +46,7 @@ const Modal = ({ isOpen, onClose, data } : any) => {
           <p className="text-xl">{data.desc}</p>
 
           <div className="absolute -top-4 right-4 z-1 flex">
-            {data.list_tech.map(({item, index} : any) => (
+            {data.list_tech.map((item, index) => (
               <RoundedImg key={index} src={item.icon} index={index} />
             ))}
           </div>

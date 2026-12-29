@@ -1,5 +1,9 @@
 
-const DoubleCurvedText = ({ type } : any) => {
+interface DoubleCurvedTextProps {
+  type: "top" | "bottom";
+}
+
+const DoubleCurvedText = ({ type }: DoubleCurvedTextProps) => {
   return (
     <svg viewBox="0 0 200 200" className="h-28 w-28 animate-spin-slow flex justify-center items-center my-auto">
       <defs>

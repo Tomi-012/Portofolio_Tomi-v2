@@ -1,7 +1,7 @@
 import CardLarge from "../components/commons/atoms/CardLarge";
 import CardSmall from "../components/commons/atoms/CardSmall";
 import HeroBanner from "../components/commons/molecules/HeroBanner";
-import { useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router";
 
 import { listProjects, listSkills } from "../utils/Constans";
 
