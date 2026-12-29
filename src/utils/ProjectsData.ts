@@ -127,6 +127,78 @@ export const projectsData = [
   },
   {
     id: 15,
+    name: 'Bongkar Karisma (Web 3D Engine)',
+    imageUrl: '/img_projects/website-3d-engine.png',
+    status: 'Interactive 3D engine disassembly simulator for Honda Karisma 125–212 cc featuring animated components and bore-up recipes.',
+    tech: 'Three.js, Vite, JavaScript, WebGL, HTML, CSS',
+    github: 'https://github.com/Tomi-012/Website-3D-Engine-',
+    demo: 'https://website-3d-engine.vercel.app/'
+  },
+  {
+    id: 16,
+    name: 'RoriHack',
+    imageUrl: '/img_projects/rorihack.jpg',
+    status: 'Bilingual membership and subscription portal featuring automated DOKU Checkout payments, license management, Telegram alerts, and security controls.',
+    tech: 'PHP, MySQL, JavaScript, CSS, DOKU Checkout, Cloudflare, Telegram Bot API',
+    github: 'https://github.com/Tomi-012',
+    demo: 'https://rorihack.biz.id/'
+  },
+  {
+    id: 17,
+    name: 'Fauzan Net Prabayar',
+    imageUrl: '/img_projects/fauzan-net-prabayar.png',
+    status: 'Prepaid ISP billing and operations platform integrating MikroTik PPPoE, Midtrans Snap, WhatsApp notifications, customer portal, and public catalog.',
+    tech: 'PHP, Tailwind CSS, JavaScript, MySQL, MikroTik API, Midtrans',
+    github: 'https://github.com/Tomi-012/Website-Prabayar-Fauzan-Net',
+    demo: 'https://prabayar.fzn.co.id'
+  },
+  {
+    id: 18,
+    name: 'Screen Translator Pro (Chrome Extension)',
+    imageUrl: '/img_projects/screen-translator-extension.png',
+    status: 'Chrome Manifest V3 extension for real-time manga & comic translation powered by 12+ BYOK Cloud Vision AI providers and a precision bubble overlay engine.',
+    tech: 'JavaScript, Chrome Extension MV3, HTML, CSS, Vision AI',
+    github: 'https://github.com/Tomi-012/Extensions-Translate-Teks-Manga-Komic',
+    demo: ''
+  },
+  {
+    id: 19,
+    name: 'Screen Translator Pro (Android)',
+    imageUrl: '/img_projects/screen-translator-mobile.png',
+    status: 'Native Android app (Kotlin & Jetpack Compose) for real-time manga and webtoon screen translation with a floating bubble overlay, hybrid BYOK AI, and offline ML Kit.',
+    tech: 'Kotlin, Jetpack Compose, Material 3, Android, Google ML Kit, Vision AI',
+    github: 'https://github.com/Tomi-012/Aplikasi-Translate-Teks-Manga-Komic',
+    demo: 'https://github.com/Tomi-012/Screen-Translator-Pro-Releases'
+  },
+  {
+    id: 20,
+    name: 'ClipForge Studio',
+    imageUrl: '/img_projects/clipforge-studio.png',
+    status: 'Self-hosted AI auto video clipper transforming long YouTube/local videos into 9:16 Shorts and 16:9 highlights with Whisper, MediaPipe, FFmpeg, Remotion, and YouTube OAuth.',
+    tech: 'React, Vite, Tailwind CSS, Remotion, Python, FastAPI, FFmpeg, Whisper, Gemini AI',
+    github: 'https://github.com/Tomi-012/ClipForge-Studio',
+    demo: ''
+  },
+  {
+    id: 21,
+    name: 'KAGE & IRON (MMORPG ASCII)',
+    imageUrl: '/img_projects/mmorpg-ascii.png',
+    status: 'Open-world web Action MMORPG rendered via a real-time 3D-to-ASCII WebGL2/GLSL shader with planar water reflections, 3 classes, visual equipment, and 21 skills.',
+    tech: 'React, TypeScript, Three.js, WebGL2, GLSL, Vite',
+    github: 'https://github.com/Tomi-012/MMORPG-ASCII',
+    demo: 'https://mmorpg-ascii.vercel.app/'
+  },
+  {
+    id: 22,
+    name: 'Raiden · Percakapan 3D',
+    imageUrl: '/img_projects/raiden-ai-3d.png',
+    status: 'Local 3D AI companion with an interactive VRM avatar, Japanese GPT-SoVITS voice synthesis (Shogun & Makoto), Faster-Whisper mic input, lip-sync, and SQLite memory.',
+    tech: 'Three.js, three-vrm, Python, FastAPI, GPT-SoVITS, Faster-Whisper, SQLite',
+    github: 'https://github.com/Tomi-012/Raiden_Project_ai_3D',
+    demo: ''
+  },
+  {
+    id: 23,
     name: 'Traffic RNN',
     imageUrl: '/img_projects/trafic-rnn_e-learning-unpam.png',
     status: 'Traffic prediction application using Recurrent Neural Network (RNN) for intelligent traffic analysis.',
@@ -135,7 +207,7 @@ export const projectsData = [
     demo: 'https://traffic-rnn.vercel.app/'
   },
   {
-    id: 16,
+    id: 24,
     name: 'SPK Calculator',
     imageUrl: '/img_projects/SPK Calculator.png',
     status: 'Multi-method Decision Support System calculator with detailed calculation logs.',
@@ -144,7 +216,7 @@ export const projectsData = [
     demo: 'https://spk-calculator.vercel.app'
   },
   {
-    id: 17,
+    id: 25,
     name: 'SawitMart',
     imageUrl: '/img_projects/sawitmart.png',
     status: 'Web application developed using Angular and Golang with SawitDB.',
@@ -153,7 +225,7 @@ export const projectsData = [
     demo: 'https://sawitmart.masrori.my.id/'
   },
   {
-    id: 18,
+    id: 26,
     name: 'Parfume Lux',
     imageUrl: '/img_projects/parfume_lux.png',
     status: 'Online perfume store website with elegant design and complete product catalog features.',
@@ -162,7 +234,7 @@ export const projectsData = [
     demo: 'https://parfume-lux.masrori.my.id/'
   },
   {
-    id: 19,
+    id: 27,
     name: 'Website PT.Cipta Hospital',
     imageUrl: 'https://masrori.my.id/fto_tmi/PT.Cipta%20Hospital.png',
     status: 'I created this website to promote PT. Cipta Hospital, in terms of services, etc. and this is to complete a project for a college assignment.',
@@ -171,7 +243,7 @@ export const projectsData = [
     demo: 'https://web-rs-pt-cipta-hospital.vercel.app/'
   },
   {
-    id: 20,
+    id: 28,
     name: 'Motion Tabs',
     imageUrl: '/img_projects/Motion-tabs.png',
     status: 'Interactive navigation menu animation implementation using pure HTML, CSS, and JavaScript.',
@@ -180,7 +252,7 @@ export const projectsData = [
     demo: 'https://motion-tabs-nav.vercel.app'
   },
   {
-    id: 21,
+    id: 29,
     name: 'Login Register',
     imageUrl: '/img_projects/login-register.png',
     status: 'A responsive Login & Register interface implementation.',

@@ -103,14 +103,16 @@ const ProjectsPage = () => {
                 >
                   <i className="fa-brands fa-github"></i> GitHub
                 </a>
-                <a
-                  href={selectedProject.demo}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2 rounded-full bg-amber-500 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-amber-600"
-                >
-                  <i className="fa-solid fa-arrow-up-right-from-square"></i> {t("liveDemo")}
-                </a>
+                {selectedProject.demo && selectedProject.demo !== "null" && (
+                  <a
+                    href={selectedProject.demo}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-2 rounded-full bg-amber-500 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-amber-600"
+                  >
+                    <i className="fa-solid fa-arrow-up-right-from-square"></i> {t("liveDemo")}
+                  </a>
+                )}
               </div>
             </div>
           </div>
