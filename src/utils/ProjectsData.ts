@@ -159,7 +159,7 @@ export const projectsData = [
     status: 'Chrome Manifest V3 extension for real-time manga & comic translation powered by 12+ BYOK Cloud Vision AI providers and a precision bubble overlay engine.',
     tech: 'JavaScript, Chrome Extension MV3, HTML, CSS, Vision AI',
     github: 'https://github.com/Tomi-012/Extensions-Translate-Teks-Manga-Komic',
-    demo: 'https://github.com/Tomi-012/Extensions-Translate-Teks-Manga-Komic'
+    demo: ''
   },
   {
     id: 19,
@@ -167,8 +167,8 @@ export const projectsData = [
     imageUrl: '/img_projects/screen-translator-mobile.png',
     status: 'Native Android app (Kotlin & Jetpack Compose) for real-time manga and webtoon screen translation with a floating bubble overlay, hybrid BYOK AI, and offline ML Kit.',
     tech: 'Kotlin, Jetpack Compose, Material 3, Android, Google ML Kit, Vision AI',
-    github: 'https://github.com/Tomi-012/Aplikasi-Translate-Teks-Manga-Komic',
-    demo: 'https://github.com/Tomi-012/Screen-Translator-Pro-Releases'
+    github: 'https://github.com/Tomi-012/Screen-Translator-Pro-Releases',
+    demo: ''
   },
   {
     id: 20,
