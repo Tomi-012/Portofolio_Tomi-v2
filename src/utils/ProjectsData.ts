@@ -110,7 +110,7 @@ export const projectsData = [
   {
     id: 13,
     name: 'MangaBurn',
-    imageUrl: '/img_projects/Homepage Website Mangaburn.png',
+    imageUrl: '/img_projects/mangaburn-homepage-v2.png',
     status: 'Modern manga & comic reading platform with complete features for comic management, bookmarking, reading history, and rating system.',
     tech: 'Next.js, React, TypeScript, Tailwind CSS, Prisma, MySQL, NextAuth.js',
     github: 'https://github.com/Tomi-012',
